@@ -17,3 +17,5 @@ Every component has an enclosing bounding box defined by the extent of the objec
 
 The **length** of this box is represented along the **red** axis, the **width** along the **green** and the **thickness** along the **blue** axis. If the components axes are set incorrectly, this may lead to a wrong interpretation of the dimensions of the component.
 
+If you are not familiar with the bounding box, checkout this video [SketchUp Skill Builder: Group axis and bounding box](https://www.youtube.com/watch?v=2UnzHwAt7mc).
+
