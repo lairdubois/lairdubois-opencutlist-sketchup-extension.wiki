@@ -2,3 +2,4 @@
 * [[Basic Assumptions]]  
 * [[Installing the Plugin]]  
 * [[Configuring Components]]  
+* [[Configuring Materials]]
