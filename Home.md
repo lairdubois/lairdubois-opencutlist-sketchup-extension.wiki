@@ -1,6 +1,6 @@
 # L'Air du Bois : Sketchup Toolbox
 
-This wiki documents and explains how to use the Sketchup plugin for best and most efficient results.
+This document explains how to use the Sketchup plugin for best and most efficient results.
 
 Disclaimer: This is currently work in progress and may change frequently (as of 20180325). A translation to French and German will be provided at a later date.
 
