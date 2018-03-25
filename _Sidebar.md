@@ -1,5 +1,4 @@
-# Overview
-
-[[Basic Assumptions]]  
-[[Installing the Plugin]]  
-[[Creating Components]]  
+* [[Home]]  
+* [[Basic Assumptions]]  
+* [[Installing the Plugin]]  
+* [[Creating Components]]  
