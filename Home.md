@@ -12,9 +12,9 @@ This plugin was written with woodworking applications in mind, but may be used f
 
 ## Overview
 
-* Installing the Plugin
-* Basic Assumptions
-* Creating and Configuring Components
+* [[Installing the Plugin]]
+* [[Basic Assumptions]]
+* [[Creating and Configuring Components]]
 * Creating and Configuring Materials
 * Generating the Parts List
 * Options for the Parts List
