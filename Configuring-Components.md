@@ -19,3 +19,6 @@ The **length** of this box is represented along the **red** axis, the **width** 
 
 If you are not familiar with the bounding box, checkout this video [SketchUp Skill Builder: Group axis and bounding box](https://www.youtube.com/watch?v=2UnzHwAt7mc).
 
+## Working with Dynamic Components
+
+This plugin also takes into account scaling of components or dynamic components. Although the description of the parts will be the same, they will appear on different lines of the Parts List.
