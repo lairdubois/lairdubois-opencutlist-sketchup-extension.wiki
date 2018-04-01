@@ -1,4 +1,4 @@
-# L'Air du Bois : Sketchup Toolbox
+# OpenCutList
 
 This document explains how to use the Sketchup plugin for best and most efficient results.
 
