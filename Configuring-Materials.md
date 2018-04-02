@@ -2,6 +2,8 @@
 
 To distinguish between different woods and forms of material (solid wood, sheet good and dimensional), material must be applied to the components. There is no need to add texture to the material, a plain color (even white) is sufficient.
 
+You can apply material to a component definition, by opening the component and applying material to all of its faces, or by just by applying material to the selected instance. In the latter case, components with the same definition may have different material applied to them.
+
 # Configuring Material
 
 The material will thereafter appear in the **Materials** tab of the plugin with a question mark to remind you that it has not yet been configured. Click on the Materials icon to open a window with configuration options.
