@@ -22,5 +22,5 @@ The Parts List can be exported to **.csv** file for further processing. If units
 
 # Printing
 
-Only the groups of the Parts List that are not hidden will appear on the printed version. The report will always show the date and the units of the model (to avoid the [https://www.youtube.com/watch?v=071cXxCNj5A](Spinal Tap  - Stonehenge Problem).
+Only the groups of the Parts List that are not hidden will appear on the printed version. The report will always show the date and the units of the model (to avoid the [Spinal Tap - Stonehenge](https://www.youtube.com/watch?v=071cXxCNj5A) problem).
 
