@@ -21,7 +21,7 @@ machined (thickness planer). Plexiglas or similar may also fall into this catego
 
 * **Dimensional**: this type corresponds to material of a given cross section that will not be further machined except cut to length.
 
-# Saving Material
+# Saving and Importing Material
 
 You may save the configured material for use in future projects. The plugin lets you export each material to its own file with extension **.skm**. You can reload this material, including all cutting parameters associated with it, into another model.
 
