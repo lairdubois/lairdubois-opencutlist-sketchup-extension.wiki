@@ -18,4 +18,4 @@ The units of pieces are displayed when the model has been configured to show the
 
 # Exporting
 
-The Parts List can be exported to **.csv** file for further processing. If you model parameters include
+The Parts List can be exported to **.csv** file for further processing. If units are show, dimensions will be exported with units.
