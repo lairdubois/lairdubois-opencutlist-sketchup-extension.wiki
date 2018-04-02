@@ -19,7 +19,7 @@ The plugin distinguishes between three types of materials:
 * **Sheet Good**: this type corresponds roughly to plywood or mdf with a given thickness that will not be further
 machined (thickness planer). Plexiglas or similar may also fall into this category.
 
-* **Dimensional**: this type corresponds to material of a given cross section that will not be further machined except cut to length.
+* **Dimensional**: this type corresponds to material of a given cross section that will not be further machined except for cutting to length.
 
 # Saving and Importing Material
 
