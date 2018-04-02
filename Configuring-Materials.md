@@ -8,6 +8,17 @@ The material will thereafter appear in the **Materials** tab of the plugin with 
 
 Oversizes are available for length, width and thickness. These parameters can be adjusted to best fit your needs or working habits. As material usually comes in selected thicknesses, you may adjust the fourth parameter. Remember that this is an actual thickness, **NOT** a nominal thickness. For example, 2x4 dimensional lumber is 1 1/2 x 2 1/2, 27mm thick rough-sawn may be a little thinner after drying.
 
+# Different Types of Material
+
+The plugin distinguishes between three types of materials:
+
+* **Solid Wood**: for this type several available thicknesses can be configured that correspond to the thicknesses available in rough-sawn wood. The plugin will match the pieces to the smallest thickness that is larger than the thickness of the piece plus oversize.
+
+* **Sheet Good**: this type corresponds roughly to plywood or mdf with a given thickness that will not be further
+machined (thickness planer). Plexiglas or similar may also fall into this category.
+
+* **Dimensional**: this type corresponds to material of a given cross section that will not be further machined except cut to length.
+
 # Saving Material
 
 You may save the configured material for use in future projects. The plugin lets you export each material to its own file with extension **.skm**. You can reload this material, including all cutting parameters associated with it, into another model.
