@@ -3,3 +3,4 @@
 * [[Installing the Plugin]]  
 * [[Configuring Components]]  
 * [[Configuring Materials]]
+* [[The Parts List]]
