@@ -1,5 +1,21 @@
 # Options
 
+Several options are available to parametrize the Parts List. A small help button next to the option gives a brief explanation.
+
+The parts are always grouped by type of material and thickness, but you may select a different ordering inside a group or have the dimension columns in a different order. For example, when cutting sheet good on a panel saw, it is usually easier to have the _width_ as first dimension instead of _length_.
+
 # Summary
 
+The top summary will list an overview of the pieces grouped by Material/Thickness with useful information for bbuying the lumber/sheets. 
+
+When the model units are metric, the square meter and cubic meter information is given. When the model units are fractional inches, the information is given in feet, square feet and board foot.
+
+The summary lists **rough** dimensions based upon the oversizes that were configured in the material. **Beware**: depending on how warped rough-sawn boards are, these oversizes may not be sufficient to get the final dimensions of your pieces.
+
+# Hiding the Units
+
+The units of pieces are displayed when the model has been configured to show them (Window -> Model Info -> Units) and to hide them when so configured. However the summary will always show the units.
+
 # Exporting
+
+The Parts List can be exported to **.csv** file for further processing. If you model parameters include
