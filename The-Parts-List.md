@@ -14,7 +14,7 @@ The summary lists **rough** dimensions based upon the oversizes that were config
 
 # Hiding the Units
 
-The units of pieces are displayed when the model has been configured to show them (Window -> Model Info -> Units) and to hide them when so configured. However the summary will always show the units.
+The units of pieces are displayed when the model has been configured to show them (`Window -> Model Info -> Units`) and to hide them when so configured. However the summary will always show the units.
 
 # Exporting
 
