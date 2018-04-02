@@ -14,4 +14,4 @@ You may save the configured material for use in future projects. The plugin lets
 
 # Removing Material
 
-You may directly delete material from the plugin. **Beware**: this will also delete the underlying Sketchup material.
+You may directly delete material from the plugin. **Beware**: this will also delete the underlying Sketchup material and apply the default material to all pieces which had the deleted material.
