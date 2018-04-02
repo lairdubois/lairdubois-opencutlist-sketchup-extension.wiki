@@ -17,5 +17,4 @@ This plugin was written with woodworking applications in mind, but may be used f
 * [[Configuring Components]]
 * [[Configuring Materials]]
 * [[The Parts List]]
-* [[Options for the Parts List]]
 
