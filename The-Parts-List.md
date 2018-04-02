@@ -16,6 +16,14 @@ The summary lists **rough** dimensions based upon the oversizes that were config
 
 The units of pieces are displayed when the model has been configured to show them (`Window -> Model Info -> Units`) and to hide them when so configured. However the summary will always show the units.
 
+# Properties of Components
+
+Some properties of parts in the list can be edited directly from the Parts List. The description (but not the instance) of the component and the material assigned to the part. Furthermore, one can define that the _length_ or (exclusively) _width_ attribute should be summable. In this case, the rough dimensions will be summed up and shown in the rough dimension column.
+
+# Numbering of Parts
+
+Parts can be enumerated with letters `A, B, C, ...` or with numbers. The enumeration can be global for the Parts List or on a per group basis. The enumeration of parts can be saved, so as not to overwrite part numbers/identifications when adding components in the future.
+
 # Exporting
 
 The Parts List can be exported to **.csv** file for further processing. If units are show, dimensions will be exported with units.
