@@ -11,6 +11,12 @@ The following screenshot shows how the red (length), green (width) and blue (thi
 
 ![Local Axes]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_2.png )
 
-Each front of the drawers is an instance of the same component, but with a different _instance_ label.
+Each front of the drawers is an instance of the same component (front_top), but with a different _instance_ label (upper and lower).
+
+There are **2 drawers** per nightstand, but in this case you may have noticed that Sketchup lists **4 Solid Components**. This is because the model contains a hidden copy of the entire nightstand. The plugin though will only list the parts of the visible nightstand.
 
 ![Components]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_3.png )
+
+When selecting only the drawer fronts, we get the following Parts List.
+
+![Parts List]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_4.png )
