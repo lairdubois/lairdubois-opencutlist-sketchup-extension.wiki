@@ -36,7 +36,7 @@ A long list of parts may contain components for which there is little informatio
 
 # Numbering of Parts
 
-Parts can be enumerated with letters `A, B, C, ...` or with numbers. The enumeration can be global for the Parts List or on a per group basis. The enumeration of parts can be saved, so as not to overwrite part numbers/identifications when adding components in the future.
+Parts can be enumerated with letters `A, B, C, ...` or with numbers. The enumeration can be global for the Parts List or on a per group basis. The **enumeration of parts can be saved**, so as not to overwrite part numbers/identifications when adding components in the future.
 
 # Exporting
 
