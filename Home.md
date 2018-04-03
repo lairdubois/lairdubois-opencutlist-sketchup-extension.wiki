@@ -6,7 +6,7 @@ Disclaimer: This is currently work in progress and may change frequently (as of 
 
 ## Approach
 
-This plugin extracts **bounding boxes** from components or selection of components in a scene to compute length, width and thickness of each piece. By adding material to the components and configuring its parameters, the plugin can find the best raw material matching the dimensions of the pieces and effectively compute a parts list.
+This plugin extracts **bounding boxes** from components or selection of components in a scene to compute length, width and thickness of each piece. By adding material to the components and configuring its parameters, the plugin can find the best raw material matching the dimensions of the pieces and effectively compute a **Parts List**.
 
 This plugin was written with woodworking applications in mind, but may be used for other projects as well.
 
