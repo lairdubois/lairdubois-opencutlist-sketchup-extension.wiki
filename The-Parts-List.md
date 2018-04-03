@@ -16,11 +16,11 @@ The summary lists **rough** dimensions based upon the oversizes that were config
 
 The units of pieces are displayed when the model has been configured to show them (`Window -> Model Info -> Units`) and to hide them when so configured. However the summary will always show the units.
 
-# Properties of Components
+# Properties of Parts
 
 Some properties of parts in the list can be edited directly from the Parts List. The description (but not the instance) of the component and the material assigned to the part. Furthermore, one can define that the _length_ or (exclusively) _width_ attribute should be summable. In this case, the rough dimensions will be summed up and shown in the rough dimension column.
 
-# Highlight Components
+# Highlight Parts
 
 A long list of parts may contain components for which there is little information, finding them in the model can sometimes be tedious. Therefore parts can be highlighted from the properties window _Highlight the part in the model_ of the part. 
 
