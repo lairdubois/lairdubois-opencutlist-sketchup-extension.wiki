@@ -20,6 +20,10 @@ The units of pieces are displayed when the model has been configured to show the
 
 Some properties of parts in the list can be edited directly from the Parts List. The description (but not the instance) of the component and the material assigned to the part. Furthermore, one can define that the _length_ or (exclusively) _width_ attribute should be summable. In this case, the rough dimensions will be summed up and shown in the rough dimension column.
 
+# Highlight Components
+
+A long list of parts may contain components for which there is little information, finding them in the model can sometimes be tedious. Therefore parts can be highlighted from the properties window _Highlight the part in the model_ of the part. 
+
 # Numbering of Parts
 
 Parts can be enumerated with letters `A, B, C, ...` or with numbers. The enumeration can be global for the Parts List or on a per group basis. The enumeration of parts can be saved, so as not to overwrite part numbers/identifications when adding components in the future.
