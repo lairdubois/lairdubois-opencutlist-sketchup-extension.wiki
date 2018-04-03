@@ -8,8 +8,8 @@ After the installation, the plugin is accessible via the menu `Extensions -> Ope
 
 The minimized window contains three main buttons:
 
-* Maximize/Minimize: to get the result window of your drawing, while not using it.
-* Parts List: to get the selected components or all the components in the current scene. 
-* Materials: the place to configure materials.
+* **Maximize/Minimize**: to get the result window of your drawing, while not using it.
+* **Parts List**: to get the selected components or all the components in the current scene. 
+* **Materials**: the place to configure materials.
 
 ![Basic Interface]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_1.png )
