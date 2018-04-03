@@ -4,6 +4,10 @@ Several options are available to parametrize the Parts List. A small help button
 
 The parts are always grouped by type of material and thickness, but you may select a different ordering inside a group or have the dimension columns in a different order. For example, when cutting sheet good on a panel saw, it is usually easier to have the _width_ as first dimension instead of _length_.
 
+# Menus
+
+There are several menus on the page. At the top right, there is the options menu. On the right side of the title bar of each group, there is a menu. Each line in the grouped parts can be clicked to open a properties window.
+
 # Summary
 
 The top summary will list an overview of the parts grouped by Material/Thickness with useful information for buying the lumber/sheets. 
