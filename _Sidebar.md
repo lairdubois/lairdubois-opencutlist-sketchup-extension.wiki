@@ -1,6 +1,6 @@
 * [[Home]]  
-* [[Basic Assumptions]]  
 * [[Installing the Plugin]]  
+* [[Basic Assumptions]]  
 * [[Configuring Components]]  
 * [[Configuring Materials]]
 * [[The Parts List]]
