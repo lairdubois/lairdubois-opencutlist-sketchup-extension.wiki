@@ -17,6 +17,6 @@ There are **2 drawers** per nightstand, but in this case you may have noticed th
 
 ![Components]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_3.png )
 
-When selecting only the drawer fronts, we get the following **Parts List**:
+When selecting only the drawer fronts, we get the following **Parts List**. If your model units are fractional, the area and volume will be replaced by **sq ft** and **board ft**.
 
 ![Parts List]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_4.png )
