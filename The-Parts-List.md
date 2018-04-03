@@ -8,17 +8,23 @@ The parts are always grouped by type of material and thickness, but you may sele
 
 The top summary will list an overview of the pieces grouped by Material/Thickness with useful information for buying the lumber/sheets. 
 
-When the model units are metric, the square meter and cubic meter information is given. When the model units are fractional inches, the information is given in feet, square feet and board foot.
+When the model units are metric, the square meter and cubic meter information is given. When the model units are not metric (fractional, decimal inches, ...), the information is given in feet, square feet and board foot.
+
+![Local Axes]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_10.png )
 
 The summary lists **rough** dimensions based upon the oversizes that were configured in the material. **Beware**: depending on how warped rough-sawn boards are, these oversizes may not be sufficient to get the final dimensions of your pieces.
 
 # Hiding the Units
 
-The units of pieces are displayed when the model has been configured to show them (`Window -> Model Info -> Units`) and to hide them when so configured. However the summary will always show the units.
+The units of pieces are displayed when the model has been configured to show them (`Window -> Model Info -> Units`) and to hide them when so configured. However the summary will always show the unit at the top, next to the filename and date.
 
 # Properties of Parts
 
 Some properties of parts in the list can be edited directly from the Parts List. The description (but not the instance) of the component and the material assigned to the part. Furthermore, one can define that the _length_ or (exclusively) _width_ attribute should be summable. In this case, the rough dimensions will be summed up and shown in the rough dimension column.
+
+![Properties of Parts]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_9.png )
+
+![Summary of Parts]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_8.png )
 
 # Highlight Parts
 
