@@ -7,4 +7,6 @@ To ensure the most meaningful results, a number of assumptions have been made wh
 * Correctly define the **component axes** to match the grain direction and/or the orientation of the piece in the raw material. Usually length/width or thickness cannot be swapped in wood.
 * Apply Sketchup material to your components and configure its parameters through the plugin option **Materials**.
 
+The following screenshot shows how the red (length), green (width) and blue (thickness) axes are aligned to the front drawer of a nightstand. In this case we want it to be made from solid oak with the grain running horizontally. To convey this intention, we set the local axes accordingly.
+
 ![Components]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_2.png )
