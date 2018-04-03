@@ -6,4 +6,4 @@ A development version may also be available at [ladb_toolbox-dev.rbz](https://gi
 
 After the installation:
 
-![Basic Interface]( lairdubois-opencutlist-sketchup-extension/docs/img/img_1.png )
+![Basic Interface]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_1.png )
