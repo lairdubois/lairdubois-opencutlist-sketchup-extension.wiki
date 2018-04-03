@@ -6,7 +6,7 @@ The parts are always grouped by type of material and thickness, but you may sele
 
 # Summary
 
-The top summary will list an overview of the pieces grouped by Material/Thickness with useful information for buying the lumber/sheets. 
+The top summary will list an overview of the parts grouped by Material/Thickness with useful information for buying the lumber/sheets. 
 
 When the model units are metric, the square meter and cubic meter information is given. When the model units are not metric (fractional, decimal inches, ...), the information is given in feet, square feet and board foot.
 
