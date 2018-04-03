@@ -10,7 +10,7 @@ This step is done in Sketchup, not in the plugin:
 
 # Configuring Material
 
-The material will thereafter appear in the **Materials** tab of the plugin with a question mark to remind you that it has not yet been configured. Click on the Materials icon to open a window with configuration options.
+The material will thereafter appear in the **Materials** tab of the plugin with a question mark to remind you that it has not yet been configured. Click on the corresponding material tile to open a window with configuration options.
 
 **Warning**: if you remove the material from this tab, it will also be removed in Sketchup!
 
