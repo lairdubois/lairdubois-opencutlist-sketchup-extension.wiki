@@ -13,7 +13,7 @@ The following screenshot shows how the red (length), green (width) and blue (thi
 
 Each drawer front is an instance of the same component (__front_top__), but with a different instance label (__upper__ and __lower__).
 
-There are **2 drawers** per nightstand, but in this case you may have noticed that Sketchup lists **4 Solid Components**. This is because the model contains a hidden copy of the entire nightstand. The plugin however will only list the **visible parts** of the nightstand in the **current scene**.
+There are **2 drawers** per nightstand, but in this case you may have noticed that Sketchup lists **4 Solid Components**. This is because this particular model contains a hidden copy of the entire nightstand. The plugin however will only list the **visible parts** of the nightstand in the **current scene**.
 
 ![Components]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_3.png )
 
