@@ -9,6 +9,8 @@ To ensure the most meaningful results, a number of assumptions have been made wh
 
 The following screenshot shows how the red (length), green (width) and blue (thickness) axes are aligned to the front drawer of a nightstand. In this case we want it to be made from solid oak with the grain running horizontally. To convey this intention, we set the local axes accordingly.
 
-[Local Axes]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_2.png )
+![Local Axes]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_2.png )
 
-[Components]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_3.png )
+Each front of the drawers is an instance of the same component, but with a different _instance_ label.
+
+![Components]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_3.png )
