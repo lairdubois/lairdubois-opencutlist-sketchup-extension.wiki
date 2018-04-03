@@ -18,6 +18,8 @@ The material will thereafter appear in the **Materials** tab of the plugin with 
 
 Oversizes are available for length, width and thickness. These parameters can be adjusted to best fit your needs or working habits. As material usually comes in selected thicknesses, you may adjust the fourth parameter. Remember that this is an actual thickness, **NOT** a nominal thickness. For example, 2x4 dimensional lumber is 1 1/2 x 2 1/2, 27mm thick rough-sawn may be a little thinner after drying.
 
+**Beware**: you can configure all dimensions without units, they will be considered in model unit. When switching units, these dimensions may become meaningless.
+
 ![Configuring Material](https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_7.png )
 
 # Different Types of Material
