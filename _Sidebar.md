@@ -1,7 +1,7 @@
 * [[Home]]  
 * [[Installing the Extension]] 
 * [[Basics]] 
-* [[Advanced Usage]]  
 * [[Configuring Components]]  
+* [[Advanced Usage]]  
 * [[Configuring Materials]]
 * [[The Parts List]]
