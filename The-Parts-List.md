@@ -26,7 +26,7 @@ The units of pieces are displayed when the model has been configured to show the
 
 Some properties of parts in the list can be edited directly from the Parts List. The description (but not the instance) of the component and the material assigned to the part. Furthermore, one can define that the _length_ or (exclusively) _width_ attribute should be summable. In this case, the rough dimensions will be summed up and shown in the rough dimension column.
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_9.png" alt="Properties of Parts" width="489">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_9.png" alt="Properties of Parts" width="350">
 
 ![Summary of Parts]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_8.png )
 
