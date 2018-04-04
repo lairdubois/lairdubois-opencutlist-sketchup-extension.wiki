@@ -12,7 +12,7 @@ This extension was written for woodworking applications, but may be used for oth
 
 ## Overview
 
-* [[Installing the Plugin]]
+* [[Installing the Extension]]
 * [[Basic Assumptions]]
 * [[Configuring Components]]
 * [[Configuring Materials]]
