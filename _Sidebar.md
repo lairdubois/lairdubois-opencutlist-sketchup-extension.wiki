@@ -1,6 +1,5 @@
 * [[Home]]  
 * [[Installing the Extension]] 
-* [[Basics]] 
 * [[Configuring Components]]  
 * [[Advanced Usage]]  
 * [[Configuring Materials]]
