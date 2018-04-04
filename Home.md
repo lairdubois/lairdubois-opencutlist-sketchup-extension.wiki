@@ -10,4 +10,5 @@ This extension extracts **bounding boxes** from components or selection of compo
 
 This extension was written for woodworking applications, but may be used for other projects as well.
 
-![Parts List](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/tree/master/docs/img/capture.jpg)
+![Parts List]
+(https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/blob/master/docs/img/capture.jpg)
