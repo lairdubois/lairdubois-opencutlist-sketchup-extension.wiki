@@ -5,7 +5,7 @@ When creating a component with _Make Component..._, you may:
 * give the component definition a name by replacing the default text (usually _Component#1_), and
 * set the component axes
 
-These parameters may be changed at a later time, but the plugin will use them to describe the part in the Parts List and to retrieve its dimensions. It is important to correctly set the component axes to convey the correct grain direction to the plugin. By default, the component axes are parallel to the model axes, but this is most likely not the intention of the user.
+These parameters may be changed at a later time, but the **OpenCutList** will use them to describe the part in the Parts List and to retrieve its dimensions. It is important to correctly set the component axes to convey the correct grain direction to the plugin. By default, the component axes are parallel to the model axes, but this is most likely not the intention of the user.
 
 ## The Description
 
