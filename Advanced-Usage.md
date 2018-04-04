@@ -1,4 +1,4 @@
-# More Advanced Usage
+# Advanced Usage
 
 To ensure the most meaningful results, a number of assumptions have been made while developing this plugin. It is essential to follow these guidelines:
 
