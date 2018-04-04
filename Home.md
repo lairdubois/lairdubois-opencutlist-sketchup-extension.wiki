@@ -6,7 +6,7 @@ Disclaimer: This is currently work in progress and may change frequently (as of 
 
 ## Approach
 
-This extension extracts **bounding boxes** from components or selection of components in a scene to compute length, width and thickness of each piece. By applying material to the components and configuring its parameters, the extension can find the best raw material matching the dimensions of the pieces and effectively compute a **Parts List**.
+**OpenCutList** extracts **bounding boxes** from components or selection of components in a scene to compute length, width and thickness of each piece. By applying material to the components and configuring its parameters, the extension can find the best raw material matching the dimensions of the pieces and effectively compute a **Parts List**.
 
 This extension was written for woodworking applications, but may be used for other projects as well.
 
