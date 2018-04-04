@@ -1,5 +1,5 @@
 * [[Home]]  
-* [[Installing the Plugin]]  
+* [[Installing the Extension]]  
 * [[Basic Assumptions]]  
 * [[Configuring Components]]  
 * [[Configuring Materials]]
