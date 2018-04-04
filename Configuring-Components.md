@@ -2,10 +2,12 @@
 
 When creating a component with _Make Component..._, you may:
 
-* give the component definition a name by replacing the default text (usually _Component#1_), and
-* set the component axes
+* give the component definition a name by replacing the default text (usually _Component#1_) or leave the default definition.
+* set the component axes or rely on the default, which is __Automatic orientation of parts__, meaning that the 3 dimensions of parts will be sorted such that the largest is interpreted as __length__ and the smallest dimension is interpreted as __thickness__.
 
-These parameters may be changed at a later time, but the **OpenCutList** will use them to describe the part in the Parts List and to retrieve its dimensions. It is important to correctly set the component axes to convey the correct grain direction to the plugin. By default, the component axes are parallel to the model axes, but this is most likely not the intention of the user.
+These parameters may be changed at a later time, but **OpenCutList** will use them to describe the part in the Parts List and to retrieve its dimensions. 
+
+It is important to correctly set the component axes to convey the correct grain direction to **OpenCutList**. By default, the component axes are parallel to the model axes, but this is most likely not the intention of the user.
 
 ## The Description
 
