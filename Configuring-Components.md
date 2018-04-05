@@ -1,5 +1,7 @@
 ## The Definition
 
+Components in Sketchup become Parts in **OpenCutList**.
+
 When creating a component with _Make Component..._, you may:
 
 * give the component definition a name by replacing the default text (usually _Component#1_) or leave the default definition.
@@ -21,6 +23,6 @@ The **length** of this box is represented along the **red** axis, the **width** 
 
 If you are not familiar with the bounding box, checkout this video [SketchUp Skill Builder: Group axis and bounding box](https://www.youtube.com/watch?v=2UnzHwAt7mc).
 
-## Working with Dynamic Components
+## Working with Scaled Components
 
-This plugin also takes into account scaling of components or dynamic components. Although the description of the parts will be the same, they will appear on different lines of the Parts List.
+**OpenCutList** also takes into account scaling of components. Although the description of the parts will be the same, they will appear on different lines of the Parts List.
