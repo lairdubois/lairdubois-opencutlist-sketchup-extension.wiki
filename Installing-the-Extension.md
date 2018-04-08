@@ -2,12 +2,12 @@ The easiest way to install the **signed extension** is by downloading it from th
 
 A development version may also be available at the github repository: [ladb_toolbox-dev.rbz](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/tree/master/dist). Please read the [Changelog](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/blob/master/CHANGELOG.md) before installing this version.
 
-After the installation, the extension is accessible via the menu `Extensions -> OpenCutList` or as an icon on the toolbar (can be found as "L'Air du Bois").
+After the installation, the extension is accessible via the menu `Extensions -> OpenCutList` or as an icon on the toolbar (can be found as **L** for "L'Air du Bois").
 
-The minimized window contains three main buttons:
+The minimized window of the extension contains three buttons:
 
 * **Maximize/Minimize**: to get the result window out of the way of your drawing.
-* **Parts List**: to get the selected components or all the components in the current scene. 
-* **Materials**: to configure materials.
+* **Parts List**: to compute the Parts List of the selected components or of all components in the current scene. 
+* **Materials**: to configure materials applied to the parts.
 
 ![Basic Interface]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_1.png )
