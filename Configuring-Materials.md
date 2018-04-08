@@ -37,6 +37,8 @@ machined (thickness planer). Plexiglas or similar may also fall into this catego
 
 You may save the configured material for use in future projects. The extension lets you export each material to its own file with extension **.skm**. You can reload this material, including all cutting parameters associated with it, into another model.
 
+If you import material with the same name as an already present material, the import will be silently ignored (Sketchup does not notify when there is already a material with the same name).
+
 # Remove Material
 
 You may directly delete material from the extension. **Beware**: this will also delete the underlying Sketchup material and apply the default material to all pieces which had the deleted material.
