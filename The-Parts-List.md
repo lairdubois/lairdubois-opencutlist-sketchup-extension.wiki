@@ -2,11 +2,11 @@
 
 Several options are available to parametrize the Parts List. A small help button next to the option gives a brief explanation.
 
-The parts are always grouped by type of material and thickness, but you may select a different ordering inside a group or have the dimension columns in a different order. For example, when cutting sheet good on a panel saw, it is usually easier to have the _width_ as first dimension instead of _length_.
+The parts are **always grouped by type of material and thickness**, but you may select a different ordering inside a group of parts or have the dimension columns in a different order. For example, when cutting sheet good on a panel saw, it is sometimes easier to have the _width_ as first column instead of _length_.
 
 # Menus
 
-There are several menus on the page. At the top right, there is the options menu. On the right side of the title bar of each group, there is a menu. Each line in the grouped parts can be clicked to open a properties window.
+There are several menus on the page. At the top right, there is the options menu. On the right side of the title bar of each group, there is also a menu. Each line in the grouped parts can be clicked to open a properties window.
 
 # Summary
 
@@ -16,11 +16,11 @@ When the model units are metric, the square meter and cubic meter information is
 
 ![Local Axes]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_10.png )
 
-The summary lists **rough** dimensions based upon the oversizes that were configured in the material. **Beware**: depending on how warped rough-sawn boards are, these oversizes may not be sufficient to get the final dimensions of your pieces.
+The summary lists **rough** dimensions based upon the oversizes that were configured in the Materials. **Beware**: depending on how warped rough-sawn boards are, these oversizes may not be sufficient to get the final dimensions out of your pieces.
 
 # Hiding the Units
 
-The units of pieces are displayed when the model has been configured to show them (`Window -> Model Info -> Units`) and to hide them when so configured. However the summary will always show the unit at the top, next to the filename and date.
+The units of pieces are displayed when the model has been configured to show them (`Window -> Model Info -> Units`) and to hide them when so configured. However the summary will always show the unit of the model at the top, next to the filename and date.
 
 # Properties of Parts
 
