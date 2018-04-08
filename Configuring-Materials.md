@@ -6,7 +6,7 @@ You can apply material to a component definition, by opening the component and a
 
 This step is done in Sketchup, not in the extension:
 
-![Applying Material](https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_5.png )
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_5.png" alt="Applying Material" width="350">
 
 # Configuring Material
 
@@ -14,13 +14,13 @@ The material will thereafter appear in the **Materials** tab of the extension wi
 
 **Warning**: if you remove the material from this tab, it will also be removed in Sketchup!
 
-![Undefined Material](https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_6.png )
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_6.png" alt="Undefined Material" width="650">
 
 Oversizes are available for length, width and thickness. These parameters can be adjusted to best fit your needs or working habits. As material usually comes in selected thicknesses, you may adjust the fourth parameter. Remember that this is an actual thickness, **NOT** a nominal thickness. For example, 2x4 dimensional lumber is 1 1/2 x 2 1/2, 27mm thick rough-sawn may be a little thinner after drying.
 
 **Beware**: you can configure all dimensions without units, they will be considered in model unit. These dimensions may become meaningless when switching units in the model.
 
-![Configuring Material](https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_7.png )
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_7.png" alt="Configuring Material" width="350">
 
 # Different Types of Material
 
