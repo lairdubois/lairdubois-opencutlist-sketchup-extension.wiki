@@ -14,7 +14,7 @@ The top summary will list an overview of the parts grouped by Material/Thickness
 
 When the model units are metric, the square meter and cubic meter information is given. When the model units are not metric (fractional, decimal inches, ...), the information is given in feet, square feet and board foot.
 
-![Local Axes]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_10.png )
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_10.png" alt="Parts List" width="650">
 
 The summary lists **rough** dimensions based upon the oversizes that were configured in the Materials. **Beware**: depending on how warped rough-sawn boards are, these oversizes may not be sufficient to get the final dimensions out of your pieces.
 
@@ -28,7 +28,8 @@ Some properties of parts in the list can be edited directly from the Parts List.
 
 <img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_9.png" alt="Properties of Parts" width="350">
 
-![Summary of Parts]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_8.png )
+
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_8.png" alt="Summary of Parts" width="650">
 
 # Highlight Parts
 
