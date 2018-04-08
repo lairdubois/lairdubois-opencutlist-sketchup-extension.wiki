@@ -40,7 +40,7 @@ Parts can be enumerated with letters `A, B, C, ...` or with numbers. The enumera
 
 # Exporting
 
-The Parts List can be exported to **.csv** file for further processing. If units are show, dimensions will be exported with units.
+The Parts List can be exported to **.csv** file for further processing. If units are shown, dimensions will be exported with units.
 
 # Printing
 
