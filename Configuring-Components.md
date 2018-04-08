@@ -1,6 +1,6 @@
 ## The Definition
 
-Components in Sketchup become Parts in **OpenCutList**.
+Instances of components in Sketchup with same thickness and same material become parts in **OpenCutList**.
 
 When creating a component with _Make Component..._, you may:
 
