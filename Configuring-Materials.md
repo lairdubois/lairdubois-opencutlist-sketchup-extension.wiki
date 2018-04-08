@@ -43,4 +43,4 @@ You may directly delete material from the extension. **Beware**: this will also 
 
 # Purge Unused Material
 
-You may also purge unused material in the same manner as via `Window -> Model Info -> Statistics`. However since the extension relies on a Sketchup function, if an unused material is selected in the material tray, it will not be deleted.
+You may also purge unused material similarly to `Window -> Model Info -> Statistics`. However since the extension relies on a Sketchup function, if an unused material is selected in the material tray, it will not be deleted.
