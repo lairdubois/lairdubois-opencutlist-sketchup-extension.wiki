@@ -24,9 +24,9 @@ Oversizes are available for length, width and thickness. These parameters can be
 
 # Different Types of Material
 
-The plugin distinguishes between three types of materials:
+The extension distinguishes between three types of materials:
 
-* **Solid Wood**: for this type several available thicknesses can be configured corresponding to the thicknesses available in rough-sawn wood. The plugin will match the pieces to the smallest thickness that is larger than the thickness of the piece plus oversize.
+* **Solid Wood**: for this type several available thicknesses can be configured corresponding to the thicknesses available in rough-sawn wood. **OpenCutList** will match the pieces to the smallest thickness that is larger than the thickness of the piece plus oversize.
 
 * **Sheet Good**: this type corresponds roughly to plywood or mdf with a given thickness that will not be further
 machined (thickness planer). Plexiglas or similar may also fall into this category.
