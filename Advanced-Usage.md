@@ -9,14 +9,14 @@ To ensure the most meaningful results, a number of assumptions have been made wh
 
 The following screenshot shows how the red (length), green (width) and blue (thickness) axes are aligned to the drawer front of a nightstand. In this case, we want it to be made from solid oak with the grain running horizontally. To convey this intention, we set the local axes accordingly.
 
-![Local Axes]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_2.png )
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_2.png" alt="Local Axes" width="350">
 
 Each drawer front is an instance of the same component (__front_top__), but with a different instance label (__upper__ and __lower__).
 
 There are **2 drawers** per nightstand, but in this case you may have noticed that Sketchup lists **4 Solid Components**. This is because this particular model contains a hidden copy of the entire nightstand. The extension however will only list the **visible parts** of the nightstand in the **current scene**.
 
-![Components]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_3.png )
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_3.png" alt="Components" width="350">
 
 When selecting only the drawer fronts, we get the following **Parts List**. If your model units are not metric, the area and volume will be replaced by **sq ft** and **board ft**.
 
-![Parts List]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_4.png )
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_4.png" alt="Parts List" width="350">
