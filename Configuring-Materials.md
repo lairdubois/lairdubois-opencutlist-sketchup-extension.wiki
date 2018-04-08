@@ -4,13 +4,13 @@ To distinguish between different woods and forms of material (solid wood, sheet 
 
 You can apply material to a component definition, by opening the component and applying material to all of its faces, or by just by applying material to the selected instance. In the latter case, components with the same definition may have different material applied to them.
 
-This step is done in Sketchup, not in the plugin:
+This step is done in Sketchup, not in the extension:
 
 ![Applying Material](https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_5.png )
 
 # Configuring Material
 
-The material will thereafter appear in the **Materials** tab of the plugin with a question mark to remind you that it has not yet been configured. Click on the corresponding material tile to open a window with configuration options.
+The material will thereafter appear in the **Materials** tab of the extension with a question mark to remind you that it has not yet been configured. Click on the corresponding material tile to open a window with configuration options.
 
 **Warning**: if you remove the material from this tab, it will also be removed in Sketchup!
 
@@ -35,8 +35,12 @@ machined (thickness planer). Plexiglas or similar may also fall into this catego
 
 # Saving and Importing Material
 
-You may save the configured material for use in future projects. The plugin lets you export each material to its own file with extension **.skm**. You can reload this material, including all cutting parameters associated with it, into another model.
+You may save the configured material for use in future projects. The extension lets you export each material to its own file with extension **.skm**. You can reload this material, including all cutting parameters associated with it, into another model.
 
-# Removing Material
+# Remove Material
 
-You may directly delete material from the plugin. **Beware**: this will also delete the underlying Sketchup material and apply the default material to all pieces which had the deleted material.
+You may directly delete material from the extension. **Beware**: this will also delete the underlying Sketchup material and apply the default material to all pieces which had the deleted material.
+
+# Purge Unused Material
+
+You may also purge unused material in the same manner as via `Window -> Model Info -> Statistics`. However since the extension relies on a Sketchup function, if an unused material is selected in the material tray, it will not be deleted.
