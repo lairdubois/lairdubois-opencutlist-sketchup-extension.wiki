@@ -39,7 +39,7 @@ You may save the configured material for use in future projects. The extension l
 
 If you import material with the same name as an already present material, the import will be silently ignored (Sketchup does not notify when there is already a material with the same name).
 
-# Remove Material
+# Removing Material
 
 You may directly delete material from the extension. **Beware**: this will also delete the underlying Sketchup material and apply the default material to all pieces which had the deleted material.
 
