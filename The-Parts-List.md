@@ -31,7 +31,7 @@ Some properties of parts in the list can be edited directly from the Parts List.
 
 <img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_8.png" alt="Summary of Parts" width="650">
 
-# Highlight Parts
+# Highlighting Parts
 
 A long list of parts may contain components for which there is little information, finding them in the model can sometimes be tedious. Therefore parts can be highlighted from the properties window _Highlight the part in the model_ of the part. 
 
