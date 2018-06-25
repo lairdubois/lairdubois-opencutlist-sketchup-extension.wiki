@@ -4,3 +4,4 @@
 * [[Advanced Usage]]  
 * [[Configuring Materials]]
 * [[The Parts List]]
+* [[Cutting Diagrams]]
