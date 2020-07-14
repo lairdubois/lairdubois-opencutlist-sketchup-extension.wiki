@@ -21,6 +21,6 @@ With version 1.9 a new self-updater was introduced which updates directly from t
 
 ## Changing the Interface Language
 
-The language of OCL is independent of the installed version of SketchUp. You may select among English, French, German and Russian by clicking on *Preferences* (lower right corner of the maximized OCL window). You must close and reopen the OCL window for this change to be applied.
+The language of **OCL** is independent of the installed version of SketchUp. You may select among English, French, German and Russian by clicking on *Preferences* (lower right corner of the maximized **OCL** window). You must close and reopen the **OCL** window for this change to be applied.
 
 [[/images/preferences.png|Preferences]]

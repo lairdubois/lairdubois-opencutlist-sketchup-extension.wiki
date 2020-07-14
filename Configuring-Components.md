@@ -1,15 +1,15 @@
 ## The Definition
 
-Instances of components in Sketchup with same thickness and same material become parts in **OpenCutList**.
+Instances of components in SketchUp with the same thickness and the same material become parts in **OCL**.
 
 When creating a component with _Make Component..._, you may:
 
 * give the component definition a **name** by replacing the default text (usually _Component#1_) or leave the default identification.
-* set the component axes or rely on the default Sketchup behaviour, which sets the component axes parallel to the model axes. The global option of the extension, __Automatic orientation of parts__, will then interpret the 3 dimensions of parts such that the largest dimension is __length__ and the smallest dimension is __thickness__, the third dimension becoming __width__.
+* set the component axes or rely on the default Sketchup behavior, which sets the component axes parallel to the model axes. The global option of the extension, __Automatic orientation of parts__, will then interpret the 3 dimensions of parts such that the largest dimension is __length__ and the smallest dimension is __thickness__, the third dimension becoming __width__.
 
-It is important to correctly set the component axes to convey the desired grain direction to **OpenCutList**. With the default Sketchup behaviour you may get unexpected results, as in the case of a short but wide part. 
+It is important to correctly set the component axes to convey the desired grain direction to **OpenCutList**. With the default Sketchup behaviour you may get unexpected results, as in the case of a short but wide part.
 
-These parameters may be changed at a later time, but **OpenCutList** will use them to describe the part in the Parts List and to retrieve its dimensions. 
+These parameters may be changed at a later time, but **OpenCutList** will use them to describe the part in the Parts List and to retrieve its dimensions.
 
 ## The Description
 
