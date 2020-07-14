@@ -6,8 +6,8 @@ After the installation, the extension is accessible via the menu `Extensions -> 
 
 The minimized window of the extension contains three buttons:
 
-* **Maximize/Minimize**: to get the result window out of the way of your drawing.
-* **Parts List**: to compute the Parts List of the selected components or of all components in the current scene. 
-* **Materials**: to configure materials applied to the parts.
-
-![Basic Interface]( https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_1.png )
+* **Maximize/Minimize**: to show/hide the result window.
+* **Materials**: to configure materials. This is an interface to the native SketchUp material. If you have already configured some material, it will show up here.
+* **Parts List**: to compute the Parts List of a selection of components or of all components in the current scene.
+* **Import**: to import parts defined as rectangular boxes from a CSV file.
+* **More**: links to documents, plans, the updater, ...
