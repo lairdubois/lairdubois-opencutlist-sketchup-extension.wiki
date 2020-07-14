@@ -4,10 +4,23 @@ A development version may also be available at the github repository: [ladb_open
 
 After the installation, the extension is accessible via the menu `Extensions -> OpenCutList` or as an icon on the toolbar (can be found as **L** for "L'Air du Bois").
 
-The minimized window of the extension contains three buttons:
+The minimized window of the extension shows four buttons:
 
-* **Maximize/Minimize**: to show/hide the result window.
+* **Maximize**: to show/hide the result window.
 * **Materials**: to configure materials. This is an interface to the native SketchUp material. If you have already configured some material, it will show up here.
 * **Parts List**: to compute the Parts List of a selection of components or of all components in the current scene.
 * **Import**: to import parts defined as rectangular boxes from a CSV file.
-* **More**: links to documents, plans, the updater, ...
+
+[[/images/menu.png|Minimized Menu]]
+
+When maximized, the toolbar adds a button **More** with various links to documents, plans, the self-updater and a link to OpenCollective.
+
+## Updating
+
+With version 1.9 a new self-updater was introduced which updates directly from the github repository. If you require a signed extension, you must update via the Extension Warehouse.
+
+## Changing the Interface Language
+
+The language of OCL is independent of the installed version of SketchUp. You may select among English, French, German and Russian by clicking on *Preferences* (lower right corner of the maximized OCL window). You must close and reopen the OCL window for this change to be applied.
+
+[[/images/preferences.png|Preferences]]
