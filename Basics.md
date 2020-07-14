@@ -47,10 +47,10 @@ If you regenerate the Parts List, you will now see the following
 
 By selecting the magnifier,
 
-[[/images/hightlight.png|Highlight]]
+[[/images/highlight.png|Highlight]]
 
 **OCL** will highlight the part in your model and give its dimensions and direction of the length axis. The part may be hidden, therefore you can enable transparency.
 
-[[/images/hightlight_2.png|Highlight]]
+[[/images/highlight_2.png|Highlight]]
 
 By clicking anywhere outside of the part, you will get back to the Parts List.
