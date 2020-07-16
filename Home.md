@@ -12,4 +12,14 @@ This extension was written for use in woodworking, but may be suited for other p
 
 **OpenCutList** is Open Source Software, however we very much appreciate your financial support.
 
-[[/images/main.png|Parts List]]
+## For the Impatient
+
+There are a number of great videos on youtube about using **OCL** for woodworking projects.
+
+- [Johannes Boernsen, OpenCutList: Automatische Schnittpläne und Materiallisten mit Sketchup erstellen](https://www.youtube.com/watch?v=55jhInrVzJU)
+- [FollowAndrew, Generate Cut-list Woodworking 3D SketchUp](https://www.youtube.com/watch?v=yrex6zLv66I)
+- [Heiko Reich, VLOG \#30 - Stücklisten und Zuschnittpläne in SketchUp erstellen](https://www.youtube.com/watch?v=dLoiFJI9LGQ)
+- [Firebird Interiors, ] (https://www.youtube.com/watch?v=wswN3mEtsCI)
+- [Jarek Ostaszewksi, SU11. SketchUp: automatyczna lista elementów i formatek do pocięcia (BOM)] (https://www.youtube.com/watch?v=VpPKP2xRbB4)
+
+For the users willing and able to read french a good entry point is [L'Air du bois](https://www.lairdubois.fr/blog/?q=opencutlist%20@sort-recent:desc).

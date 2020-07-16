@@ -11,7 +11,7 @@ The minimized window of the extension shows four buttons:
 * **Parts List**: to compute the Parts List of a selection of components or of all components in the current scene.
 * **Import**: to import parts defined as rectangular boxes from a CSV file.
 
-[[/images/menu.png|Minimized Menu]]
+<img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/images/menu.png" alt="Minimized Menu" width="150px">
 
 When maximized, the toolbar adds a button **More** with various links to documents, plans, the self-updater and a link to OpenCollective.
 
@@ -23,4 +23,4 @@ With version 1.9 a new self-updater was introduced which updates directly from t
 
 The language of **OCL** is independent of the installed version of SketchUp. You may select among English, French, German and Russian by clicking on *Preferences* (lower right corner of the maximized **OCL** window). You must close and reopen the **OCL** window for this change to be applied.
 
-[[/images/preferences.png|Preferences]]
+<img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/images/preferences.png" alt="Preferences Menu" width="350px">
