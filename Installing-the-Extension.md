@@ -4,7 +4,7 @@ A development version may also be available at the github repository: [ladb_open
 
 After the installation, the extension is accessible via the menu `Extensions -> OpenCutList` or as an icon on the toolbar.
 
-<img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/toolbar.png" alt="Toolbar" width="350px">
+<img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/toolbar.png" alt="Toolbar" width="550px">
 
 The minimized window of the extension shows four buttons:
 
@@ -20,6 +20,8 @@ When maximized, the toolbar adds a button **More** with various links to documen
 ## Updating
 
 With version 1.9 a new self-updater was introduced which updates directly from the github repository. However if you require a signed extension, you must update via the Extension Warehouse.
+
+<img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/selfupdater.png" alt="Self-Updater" width="550px">
 
 ## Changing the Interface Language
 

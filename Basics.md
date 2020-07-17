@@ -24,7 +24,7 @@ Sized to be entered are **real** sizes **NOT** nominal sizes. Therefore a MDF 24
 
 MDF does not have a grain direction, but for some sheet goods you may want to select grain direction. The grain always runs along the length of the sheet. If you want it to run across the width, swap length/width of your sheet.
 
-## Assigning Material to parts
+## Assigning Material to Parts
 
 There are at least two ways to assign this material to your component.
 
