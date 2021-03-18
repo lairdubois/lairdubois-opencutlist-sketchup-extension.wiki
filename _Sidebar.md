@@ -1,8 +1,0 @@
-* [[Home]]  
-* [[Installing the Extension]]
-* [[Basics]]
-* [[Configuring Components]]  
-* [[Advanced Usage]]  
-* [[Configuring Materials]]
-* [[The Parts List]]
-* [[Cutting Diagrams]]
