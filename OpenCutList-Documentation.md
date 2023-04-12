@@ -1,3 +1,3 @@
-A comprehensive documentation to **OpenCutList** will be available at [docs.opencutlist.org](https://docs.opencutlist.org).
+A comprehensive documentation to **OpenCutList** is available at [docs.opencutlist.org](https://docs.opencutlist.org).
 
 
